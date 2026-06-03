@@ -218,7 +218,7 @@
 <div class="page-header">
   <div class="header-eyebrow">PyData London 2026 · 5–7 June</div>
   <div class="header-title">Volunteer Coverage Map</div>
-  <div class="header-sub">Sign-up state as of 3 June 2026 · Registration &amp; session hosts are vital roles</div>
+  <div class="header-sub">Sign-up state as of 3 June 2026 · Session hosts are top priority · Registration deprioritised · One host per room is sufficient</div>
 </div>
 
 <div class="legend-bar">
@@ -227,9 +227,9 @@
   <div class="legend-item"><div class="legend-swatch" style="background:var(--amber-bg);border:1px solid var(--amber-border)"></div>Partly covered (≥50%)</div>
   <div class="legend-item"><div class="legend-swatch" style="background:var(--red-bg);border:1px solid var(--red-border)"></div>Critical (&lt;50% or empty)</div>
   <div class="legend-divider"></div>
-  <div class="legend-item"><span class="imp-tag imp-vital">Vital</span>Registration &amp; session hosts</div>
+  <div class="legend-item"><span class="imp-tag imp-vital">Vital</span>Session hosts</div>
   <div class="legend-item"><span class="imp-tag imp-support">Support</span>Tutorial &amp; keynote</div>
-  <div class="legend-item"><span class="imp-tag imp-minor">Minor</span>Greeters &amp; social</div>
+  <div class="legend-item"><span class="imp-tag imp-minor">Minor</span>Registration, greeters &amp; social</div>
 </div>
 
 <div class="filters">
@@ -252,9 +252,9 @@ const days = [
     id: 'fri',
     label: 'Friday 5 June',
     slots: [
-      { name: "Registration desk",             time: "7:30–10:30",     filled: 5, total: 5, imp: "vital" },
-      { name: "Registration desk",             time: "10:30–13:20",    filled: 3, total: 4, imp: "vital" },
-      { name: "Registration desk",             time: "13:20–17:30",    filled: 3, total: 3, imp: "vital" },
+      { name: "Registration desk",             time: "7:30–10:30",     filled: 5, total: 5, imp: "minor" },
+      { name: "Registration desk",             time: "10:30–13:20",    filled: 3, total: 4, imp: "minor" },
+      { name: "Registration desk",             time: "13:20–17:30",    filled: 3, total: 3, imp: "minor" },
       { name: "Session host – Grand Hall",     time: "8:45–12:20",     filled: 1, total: 1, imp: "vital" },
       { name: "Session host – Doddington",     time: "8:45–12:20",     filled: 1, total: 1, imp: "vital" },
       { name: "Session host – Hardwick",       time: "8:45–12:20",     filled: 1, total: 1, imp: "vital" },
@@ -279,12 +279,12 @@ const days = [
     id: 'sat',
     label: 'Saturday 6 June',
     slots: [
-      { name: "Registration desk",             time: "7:30–10:20",    filled: 5, total: 5, imp: "vital" },
-      { name: "Registration desk",             time: "10:20–13:40",   filled: 2, total: 4, imp: "vital" },
-      { name: "Registration desk",             time: "13:40–17:00",   filled: 1, total: 3, imp: "vital" },
+      { name: "Registration desk",             time: "7:30–10:20",    filled: 5, total: 5, imp: "minor" },
+      { name: "Registration desk",             time: "10:20–13:40",   filled: 2, total: 4, imp: "minor" },
+      { name: "Registration desk",             time: "13:40–17:00",   filled: 1, total: 3, imp: "minor" },
       { name: "Session host – Grand Hall S1",  time: "10:15–12:40",   filled: 2, total: 2, imp: "vital" },
       { name: "Session host – Grand Hall S2",  time: "10:15–12:40",   filled: 2, total: 2, imp: "vital" },
-      { name: "Session host – Doddington",     time: "10:15–12:40",   filled: 1, total: 2, imp: "vital" },
+      { name: "Session host – Doddington",     time: "10:15–12:40",   filled: 1, total: 1, imp: "vital" },
       { name: "Session host – Hardwick",       time: "10:15–12:40",   filled: 2, total: 2, imp: "vital" },
       { name: "Session host – Grand Hall S1",  time: "14:35–17:00",   filled: 2, total: 2, imp: "vital" },
       { name: "Session host – Grand Hall S2",  time: "14:35–17:00",   filled: 0, total: 2, imp: "vital" },
@@ -302,15 +302,15 @@ const days = [
     id: 'sun',
     label: 'Sunday 7 June',
     slots: [
-      { name: "Registration desk",             time: "7:30–10:20",    filled: 4, total: 5, imp: "vital" },
-      { name: "Registration desk",             time: "10:20–13:40",   filled: 4, total: 4, imp: "vital" },
-      { name: "Registration desk",             time: "13:40–17:00",   filled: 1, total: 3, imp: "vital" },
+      { name: "Registration desk",             time: "7:30–10:20",    filled: 4, total: 5, imp: "minor" },
+      { name: "Registration desk",             time: "10:20–13:40",   filled: 4, total: 4, imp: "minor" },
+      { name: "Registration desk",             time: "13:40–17:00",   filled: 1, total: 3, imp: "minor" },
       { name: "Session host – Grand Hall",     time: "10:00–12:30",   filled: 2, total: 2, imp: "vital" },
-      { name: "Session host – Doddington",     time: "10:00–12:30",   filled: 1, total: 2, imp: "vital" },
+      { name: "Session host – Doddington",     time: "10:00–12:30",   filled: 1, total: 1, imp: "vital" },
       { name: "Session host – Hardwick",       time: "10:00–12:30",   filled: 2, total: 2, imp: "vital" },
       { name: "Session host – Grand Hall",     time: "14:30–17:00",   filled: 2, total: 2, imp: "vital" },
       { name: "Session host – Doddington",     time: "14:30–17:00",   filled: 2, total: 2, imp: "vital" },
-      { name: "Session host – Hardwick",       time: "14:30–17:00",   filled: 1, total: 2, imp: "vital" },
+      { name: "Session host – Hardwick",       time: "14:30–17:00",   filled: 1, total: 1, imp: "vital" },
       { name: "Keynote support",               time: "Sunday PM",     filled: 2, total: 2, imp: "support" },
       { name: "Lightning talk assistant",      time: "8:45–9:45",     filled: 1, total: 1, imp: "support" },
     ]
